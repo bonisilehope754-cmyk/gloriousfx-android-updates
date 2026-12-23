@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "appId": "com.gloriousfx.quantumea",
+  "appName": "Glorious FX-Trader",
+  "versionName": "REPLACE_WITH_ACTUAL_VERSION_NAME",
+  "versionCode": 1,
+  "minimumSupportedVersionCode": 1,
+  "mandatory": true,
+  "releaseNotes": "Replace with concise public release notes.",
+  "publishedAt": "2026-01-01T00:00:00Z",
+  "apkUrl": "https://github.com/REPLACE_WITH_GITHUB_OWNER/gloriousfx-android-updates/releases/download/v1.0.0-1/Glorious-FX-Trader.apk",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+}
