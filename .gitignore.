@@ -1,0 +1,13 @@
+
+# Never commit signing keys, APKs, credentials, or private source code here
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.apk
+*.aab
+*.env
+.env*
+google-services.json
+local.properties
+signing.properties
