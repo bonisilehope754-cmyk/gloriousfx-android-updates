@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "appId": "com.gloriousfx.quantumea",
   "appName": "Glorious FX-Trader",
-  "versionName": "1.0.2",
-  "versionCode": 3,
-  "minimumSupportedVersionCode": 3,
+  "versionName": "1.0.3",
+  "versionCode": 4,
+  "minimumSupportedVersionCode": 4,
   "mandatory": true,
-  "releaseNotes": "Added Firebase push notifications and native floating EA status overlay.",
-  "publishedAt": "2026-12-26T04:56:41Z",
-  "apkUrl": "https://github.com/bonisilehope754-cmyk/gloriousfx-android-updates/releases/download/v1.0.2-3/Glorious-FX-Trader.apk",
-  "sha256": "a18c172fd75c7841526da5a07502d5e212e5fb46350dadf78df9ec4ef189a16b"
+  "releaseNotes": "Update required for full operation of the app.",
+  "publishedAt": "2026-12-26T06:15:58Z",
+  "apkUrl": "https://github.com/bonisilehope754-cmyk/gloriousfx-android-updates/releases/download/v1.0.3-4/Glorious-FX-Trader.apk",
+  "sha256": "276c9f1abbbd9e3b0e56b91223949a640ce7755cee905219db4324aea38788f2"
 }
