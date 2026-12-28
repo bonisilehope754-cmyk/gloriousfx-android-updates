@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "appId": "com.gloriousfx.quantumea",
   "appName": "Glorious FX-Trader",
-  "versionName": "1.0.5",
-  "versionCode": 6,
-  "minimumSupportedVersionCode": 6,
+  "versionName": "1.0.6",
+  "versionCode": 7,
+  "minimumSupportedVersionCode": 7,
   "mandatory": true,
-  "releaseNotes": "Fix Android SDK setup for automatic releases",
-  "publishedAt": "2026-12-28T00:22:31Z",
-  "apkUrl": "https://github.com/bonisilehope754-cmyk/gloriousfx-android-updates/releases/download/v1.0.5-6/Glorious-FX-Trader.apk",
-  "sha256": "f0dc12844c5491f5bbd54f3ced0e564eb5d1b885374f4dbbd4cd3489d48747b2"
+  "releaseNotes": "Fix mobile broker inputs and hide internal EA diagnostics",
+  "publishedAt": "2026-12-28T04:00:10Z",
+  "apkUrl": "https://github.com/bonisilehope754-cmyk/gloriousfx-android-updates/releases/download/v1.0.6-7/Glorious-FX-Trader.apk",
+  "sha256": "90a4f84205482e3751f72e7b0d3fa5919671d5473feeaafefbc45f1d0ce279c1"
 }
