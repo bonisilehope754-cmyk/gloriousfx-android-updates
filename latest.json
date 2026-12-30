@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "appId": "com.gloriousfx.quantumea",
   "appName": "Glorious FX-Trader",
-  "versionName": "1.0.12",
-  "versionCode": 13,
-  "minimumSupportedVersionCode": 13,
+  "versionName": "1.0.13",
+  "versionCode": 14,
+  "minimumSupportedVersionCode": 14,
   "mandatory": true,
-  "releaseNotes": "Fix mobile broker inputs and hide internal EA diagnostics",
-  "publishedAt": "2026-12-29T20:14:56Z",
-  "apkUrl": "https://github.com/bonisilehope754-cmyk/gloriousfx-android-updates/releases/download/v1.0.12-13/Glorious-FX-Trader.apk",
-  "sha256": "571a95ca4e8b4349452552c323db265dd570800334deb35c2b6d214ffed130f3"
+  "releaseNotes": "Fix missing Android WebView CookieManager import",
+  "publishedAt": "2026-12-30T20:51:15Z",
+  "apkUrl": "https://github.com/bonisilehope754-cmyk/gloriousfx-android-updates/releases/download/v1.0.13-14/Glorious-FX-Trader.apk",
+  "sha256": "6296bc8c545e209fb2bdd1ce6b4d69a5f5ec7b07d17cecb5bfa48cc3452d1acf"
 }
