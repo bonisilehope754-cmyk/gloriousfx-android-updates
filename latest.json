@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "appId": "com.gloriousfx.quantumea",
   "appName": "Glorious FX-Trader",
-  "versionName": "1.0.17",
-  "versionCode": 18,
-  "minimumSupportedVersionCode": 18,
+  "versionName": "1.0.18",
+  "versionCode": 19,
+  "minimumSupportedVersionCode": 19,
   "mandatory": true,
-  "releaseNotes": "Restore automatic Android release trigger",
-  "publishedAt": "2026-12-31T15:16:43Z",
-  "apkUrl": "https://github.com/bonisilehope754-cmyk/gloriousfx-android-updates/releases/download/v1.0.17-18/Glorious-FX-Trader.apk",
-  "sha256": "8724f476bc4df6b6c5a554c28f2f195abf8d11e6a769da959833b0d0e2b7d453"
+  "releaseNotes": "Clean Android update version display",
+  "publishedAt": "2026-12-31T15:21:42Z",
+  "apkUrl": "https://github.com/bonisilehope754-cmyk/gloriousfx-android-updates/releases/download/v1.0.18-19/Glorious-FX-Trader.apk",
+  "sha256": "f1df8dfa45cd5f318731807f8963d132128481559f20846a8f1339033111cace"
 }
